@@ -4,8 +4,8 @@ body {
 
 #logo {
     position: absolute;
-    left: 2%;
-    top: 13px;
+    left: 0px;
+    top: 0px;
 }
 
 .header {
@@ -14,17 +14,113 @@ body {
     padding: 20px;
     text-align: center;
     border-radius: 15px;
+    border-color: #000000;
+    border-width: 4px;
+    border-style: solid;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+  button1 {
+    background-color: #ffffff;
+    border: none;
+    color: rgb(0, 0, 0);
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 8px;
+    right: 200px;
+    position: absolute;
+    top : 5%;
+    border-color: #000000;
+    border-width: 4px;
+    border-style: solid;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 1.0);
+}
+ button {
+    background-color: #ffffff;
+    border: none;
+    color: rgb(0, 0, 0);
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border-radius: 8px;
+    right: 50px;
+    position: absolute;
+    top : 5%;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 1.0);
+    border-color: #000000;
+    border-width: 4px;
+    border-style: solid;
+
 }
 
 .nav {
-  right: 4%;
+  font-size: 25px;
+  left: 10%;
   position: absolute;
   top: 7%;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 1.0);
 }
 
 .nav a {
     color: white;
-    text-decoration: underline;
+    text-decoration: none;
     font-size: 25px;
     padding: 5px;
+}
+
+.footer {
+  background: #333; 
+  color: #fff; 
+  padding: 20px 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  border-color: #000000;
+  border-width: 4px;
+  border-style: solid;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+  border-top: 4px solid #000000; 
+  border-radius: 15px;  
+  bottom: auto;
+  position: fixed;
+  bottom: 0;
+  width: 92%;
+} 
+
+#logo1 {
+    left: 0px;
+    top: -10px;
+    position: absolute;
+    
+}
+
+.footer p1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 1.0);
+    position: relative;
+    left: 40px;
+    font-size : 15px;
+}
+
+.footer p2 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 1.0);
+    position: relative;
+    left: 0px;
+    font-size : 15px;
+}
+
+.logos {
+    display: flex;
+    gap: 30px;
+    left: 500px;
+    position: absolute;
 }
